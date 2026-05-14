@@ -1,0 +1,6 @@
+dicttoxml
+fastapi
+pandas
+pydantic
+sqlalchemy
+uvicorn
