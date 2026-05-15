@@ -11,6 +11,7 @@ A REST API for looking up Olympic Games data, built with FastAPI and SQLite.
 ## How to run
 From the project root, install dependencies and start the server:
 ```bash
+# from the project root
 pip install -r requirements.txt
 uvicorn main:app --reload
 ```
@@ -22,6 +23,7 @@ Render URL: https://assignment-1-idg2001.onrender.com/docs
 ## How to test
 From the project root, install dev dependencies and run the test tools:
 ```bash
+# from the project root
 pip install -r requirements-dev.txt
 pytest
 mypy .
