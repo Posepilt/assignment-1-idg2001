@@ -1,4 +1,4 @@
-"""Token management endpoint."""
+"""Token management endpoint"""
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 from app.database import get_db
@@ -10,7 +10,7 @@ router = APIRouter()
 
 @router.post("/tokens", response_model=TokenResponse)
 def add_tokens(payload: TokenAdd, db: Session = Depends(get_db)):
-    """Add tokens directly to a user's account."""
+    """Add tokens directly to a user's account"""
     user = db.query(User).filter(User.id == payload.user_id).first()
     if not user:
         raise HTTPException(status_code=404, detail="User not found")

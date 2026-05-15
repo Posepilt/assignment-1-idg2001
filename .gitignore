@@ -1,7 +1,8 @@
 .DS_Store
-olympic.db
-test.db
+*.db
 venv/
+.venv/
 __pycache__/
+*.pyc
 .pytest_cache/
 .mypy_cache/

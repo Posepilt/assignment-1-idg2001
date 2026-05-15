@@ -1,4 +1,4 @@
-"""Country data endpoint."""
+"""Country data endpoint"""
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
 from app.database import get_db
@@ -16,7 +16,7 @@ def get_country(
     db: Session = Depends(get_db),
     user=Depends(consume_token),
 ):
-    """Get all Olympic results for a country, grouped by sport."""
+    """Get all Olympic results for a country, grouped by sport"""
     noc = noc.upper()
     matching_records = db.query(OlympicEvent).filter(OlympicEvent.noc == noc).all()
 
