@@ -1,4 +1,4 @@
-"""Athlete data endpoint."""
+"""Athlete data endpoint"""
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
 from app.database import get_db
@@ -16,7 +16,7 @@ def get_athlete(
     db: Session = Depends(get_db),
     user=Depends(consume_token),
 ):
-    """Search for an athlete by name and return their Olympic results."""
+    """Search for an athlete by name and return their Olympic results"""
     search_name = name.replace("-", " ")
     matching_records = db.query(OlympicEvent).filter(
         OlympicEvent.name.ilike(f"%{search_name}%")
